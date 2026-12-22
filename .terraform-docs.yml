@@ -8,7 +8,7 @@ content: |-
 
   ### main.tf
   ```hcl
-  {{ include "examples/basic/main.tf" }}
+  {{ include "examples/vault-managed-pki/main.tf" }}
   ```
 
   {{ .Requirements }}
